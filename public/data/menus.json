@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-03T05:56:51.551Z",
-  "weekday": 4,
+  "generatedAt": "2026-12-04T06:36:51.364Z",
+  "weekday": 5,
   "menus": [
     {
       "id": "andel-restaurant",
@@ -12,27 +12,27 @@
       "items": [
         {
           "type": "soup",
-          "name": "Čočková polévka s uzeninou a chlebovými krutony",
+          "name": "Gulášová polévka z mletého masa",
           "price": 55
         },
         {
           "type": "main",
-          "name": "Dušené vepřové v mrkvi, vařené brambory",
+          "name": "Penne s brokolicí, sýrová omáčka, rukola, sýr",
           "price": 184
         },
         {
           "type": "main",
-          "name": "Pomalu pečený pikantní vepřový bůček v hoisin omáčce, baby karotka, jarní cibulka, rýže",
+          "name": "Pečené kuřecí stehno na másle, bramborová kaše, okurkový salátek",
           "price": 194
         },
         {
           "type": "main",
-          "name": "Halloumi wrap, zelenina, bylinkový dresink, rukolový salátek, cherry rajčata, balsamico redukce",
+          "name": "Vepřové nudličky v teriyaki, fazolky, sezam, rýže",
           "price": 194
         },
         {
           "type": "main",
-          "name": "Hovězí minutkový guláš, hranolky, beraní rohy, feferonky, křen",
+          "name": "Mexické burrito, zeleninový salátek, zakysaná smetana",
           "price": 224
         }
       ]
@@ -47,28 +47,28 @@
       "items": [
         {
           "type": "soup",
-          "name": "Kuřecí krém s krutóny",
+          "name": "Žampiónový krém",
           "price": 38
         },
         {
           "type": "main",
-          "name": "Hovězí na česneku, listový špenát, bramborové knedlíky",
+          "name": "Bramborové knedlíky plněné uzeným masem, kysané zelí, cibulka",
           "price": 175
         },
         {
           "type": "main",
-          "name": "Filírované krůtí prso, pečená rajčata, hráškové pyré",
-          "price": 175
+          "name": "Grilované kuřecí prso, čedarová omáčka, krokety",
+          "price": 179
         },
         {
           "type": "main",
-          "name": "Zapečené šunkofleky, okurka",
+          "name": "Srbské vepřové rizoto, červená řepa",
           "price": 169
         },
         {
           "type": "main",
-          "name": "Thajské rybí kari, rýže basmati",
-          "price": 199
+          "name": "3ks Kynuté lívance s lesním ovocem a šlehačkou",
+          "price": 169
         }
       ]
     },
@@ -82,18 +82,18 @@
       "items": [
         {
           "type": "soup",
-          "name": "TOSKÁNSKÁ POLÉVKA S BRAMBORAMI, KLOBÁSOU SALSICCIA A FAZOLEMI",
+          "name": "KUŘECÍ VÝVAR S MASEM, ZELENINOU A FRITÁTOVÝMI NUDLEMI",
           "price": 69
         },
         {
           "type": "main",
-          "name": "PEČENÝ VEPŘOVÝ BOK SE SALSOU VERDE, MRKVÍ, CELEREM, PETRŽELÍ, HRÁŠKEM, ANČOVIČKAMI A BAZALKOU",
+          "name": "HOVĚZÍ STROGANOFF S ČERVENÝM VÍNEM A JASMÍNOVOU RÝŽÍ",
           "price": 209
         },
         {
           "type": "main",
-          "name": "BRAMBOROVÉ NOKY S RAJČATOVOU OMÁČKOU, SMETANOU, PEČENÝM ČESNEKEM, MOZZARELLOU FIOR DI LATTE A OLIVOVOU HLÍNOU",
-          "price": 199
+          "name": "TELECÍ MAMINHA S OMÁČKOU Z PEČENÉHO ČESNEKU, MÁSLOVÝM HRÁŠKEM A ŠŤOUCHANÝMI BRAMBORAMI S UZENÝM MÁSLEM",
+          "price": 229
         },
         {
           "type": "main",
@@ -102,7 +102,7 @@
         },
         {
           "type": "main",
-          "name": "PIZZA S RAJČATOVÝM ZÁKLADEM, BAZALKOVÝM PESTEM, MOZZARELLOU, SALÁMEM VENTRICINA A GORGONZOLOU",
+          "name": "PIZZA SE SMETANOU, MOZZARELLOU, SALÁMEM TOSCANO, SLANINOU A PARMAZÁNEM",
           "price": 199
         }
       ]
@@ -116,28 +116,28 @@
       "message": "Načteno.",
       "items": [
         {
-          "type": "main",
-          "name": "Bílá zelnice s klobásou a bramborem",
+          "type": "soup",
+          "name": "Špenátový krém se smetanou a slaninou, krutony",
           "price": 49
         },
         {
           "type": "main",
-          "name": "Dýňové rizoto se zeleným hráškem, bílým vínem, máslem a sýrem Gran Moravia",
-          "price": 179
-        },
-        {
-          "type": "main",
-          "name": "Smažené karbanátky s bramborovou kaší a okurkovým salátkem",
+          "name": "Strapačky s uzeným masem, bílým zelím, vídeňskou cibulkou a silnou šťávou",
           "price": 189
         },
         {
           "type": "main",
-          "name": "Kuřecí stehno ala bažant s červeným zelím, bramborovými špalíčky, silnou šťávou a vídeňskou cibulkou (1,3,7",
-          "price": 189
+          "name": "Retro katův šleh z vepřové panenky s bramboráčky",
+          "price": 199
         },
         {
           "type": "main",
-          "name": "Hovězí Gangster burger – listový salát, rajče, čedar, slanina, jalapeňos a chipotle majonéza, hranolky",
+          "name": "Maďarský hovězí guláš s čerstvou cibulkou a houskovým knedlíkem",
+          "price": 209
+        },
+        {
+          "type": "main",
+          "name": "Hovězí burger s camembertem – listový salát, rajče, camembert, karamelizovaná cibulka a brusinková majonéza, hranolky",
           "price": 259
         },
         {
@@ -156,34 +156,29 @@
       "message": "Načteno.",
       "items": [
         {
-          "type": "main",
-          "name": "Bramboračka s houbami",
+          "type": "soup",
+          "name": "Kuřecí vývar s masem, zeleninou a kapáním",
           "price": 49
         },
         {
           "type": "main",
-          "name": "Uzená krkovice se špenátem, mix knedlíků",
+          "name": "Kuřecí řízek s domácím bramborovým salátem",
           "price": 185
         },
         {
           "type": "main",
-          "name": "Smažená vinná klobása s vařeným bramborem a hořčicí",
-          "price": 179
+          "name": "Vepřová kýta na paprice s těstovinami",
+          "price": 185
         },
         {
           "type": "main",
-          "name": "Králík na hořčici a bílém víně s restovanou kořenovou zeleninou a bramborovou kaší",
+          "name": "Tomatové risotto s krevetami, bazalkovým pestem a parmaz.",
           "price": 189
         },
         {
           "type": "main",
-          "name": "Poké s lososem, rýží, wakame řasy, edamame fazole, nakládaný zázvor, okurka, ředkvičky, ledový salát, sojová omáčka, wasabi majonéza, sezamové semínko",
-          "price": 219
-        },
-        {
-          "type": "main",
-          "name": "Hovězí burger s cheddarem, cibulovou marmeládou, uzenou majonézou, ledovým salátem, rajče, červená cibule, kyselá okurka s hranolkami",
-          "price": 199
+          "name": "Kuřecí steak s broskví a sýrem s hranolkami, tatarka",
+          "price": 195
         }
       ]
     },
