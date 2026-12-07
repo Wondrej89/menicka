@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-04T15:33:01.326Z",
-  "weekday": 5,
+  "generatedAt": "2026-12-07T17:58:08.337Z",
+  "weekday": 1,
   "menus": [
     {
       "id": "andel-restaurant",
@@ -8,7 +8,7 @@
       "url": "https://www.restauraceandel.cz/denni-nabidka",
       "status": "ok",
       "source": "fallback",
-      "message": "Zobrazeno ukázkové menu (Nepodařilo se rozpoznat položky menu.).",
+      "message": "Zobrazeno ukázkové menu (Menu pro dnešní den není na stránce dostupné.).",
       "items": [
         {
           "type": "soup",
@@ -36,28 +36,28 @@
       "message": "Načteno (stránka neobsahuje označení dnešního dne, zobrazeny rozpoznané položky).",
       "items": [
         {
-          "type": "soup",
-          "name": "Hovězí vývar s masem, zeleninou a nudlemi ( 1a,3,9 )",
+          "type": "main",
+          "name": "z pečené zeleniny, tarhoňa",
           "price": 38
         },
         {
           "type": "main",
-          "name": "Špikované hovězí s rajskou omáčkou, houskové knedlíky/ těstoviny (1a,3,9)",
+          "name": "Segedínský guláš, houskové knedlíky (1a,3,7)",
           "price": 175
         },
         {
           "type": "main",
-          "name": "Kuřecí nudličky Tikka Masala, rýže basmati",
-          "price": 175
+          "name": "Smažený sýr, vařené brambory, tatarka (1a,3,7)",
+          "price": 169
         },
         {
           "type": "main",
-          "name": "Steak z vepřové krkovice, fazolky na slanině, pečené brambory s rozmarýnem",
-          "price": 185
+          "name": "Pečené krůtí prso, grilovaná zelenina, bulgur (1a)",
+          "price": 179
         },
         {
           "type": "main",
-          "name": "Hříbkové risotto s bílým vínem, hladkolistou petrželí a parmazánem",
+          "name": "Tortigllioni s tyrolským špekem, omáčkou z pečených paprik, rukolou a parmazánem",
           "price": 175
         }
       ]
@@ -97,53 +97,33 @@
       "items": [
         {
           "type": "soup",
-          "name": "Špenátový krém se smetanou a slaninou, krutony",
+          "name": "Rajčatový krém zjemněný smetanou, fritátové nudle",
           "price": 49
         },
         {
           "type": "main",
-          "name": "Strapačky s uzeným masem, bílým zelím, vídeňskou cibulkou a silnou šťávou",
+          "name": "Kuřecí medailonky na grilu s omáčkou z brusinek, červeného vína a demi glace, bramborové krokety",
           "price": 189
         },
         {
           "type": "main",
-          "name": "Retro katův šleh z vepřové panenky s bramboráčky",
+          "name": "Salát s vepřovou panenkou, mixem listových salátů, avokádem, rajčetem, paprikou, balkánským sýrem, ořechy a francouzským dresinkem, opečená tortilla",
           "price": 199
         },
         {
           "type": "main",
-          "name": "Maďarský hovězí guláš s čerstvou cibulkou a houskovým knedlíkem",
+          "name": "Rajská omáčka s hovězí pečení a houskovým knedlíkem",
           "price": 209
         },
         {
           "type": "main",
-          "name": "Hovězí burger s camembertem – listový salát, rajče, camembert, karamelizovaná cibulka a brusinková majonéza, hranolky",
+          "name": "Hovězí Blue cheese burger – listový salát, rajče, modrý sýr a česneková majonéza, hranolky",
           "price": 259
         },
         {
           "type": "main",
           "name": "Domácí lívance s omáčkou z lesních plodů a zakysanou smetanou",
           "price": 149
-        },
-        {
-          "type": "main",
-          "name": "Krvavá prdelačka s kroupami a krutony z opečeného chleba",
-          "price": 49
-        },
-        {
-          "type": "main",
-          "name": "Špekové knedlíky s bílým zelím, vyškvařenou slaninou, vídeňskou cibulkou a silnou šťávou",
-          "price": 189
-        },
-        {
-          "type": "main",
-          "name": "Salát s kuřecím masem, mixem listových salátů, mangem, chilli, salátovou okurkou, rajčetem, červenou cibulkou a dresinkem ze zakysané smetany, majonézy a citronové šťávy, opečený toast",
-          "price": 189
-        },
-        {
-          "type": "main",
-          "name": "Vepřové kotletky bez kosti na grilu s fazolkami na slanině, sázeným vejcem, šťouchaným bramborem a silnou šťávou",
-          "price": 199
         }
       ]
     },
@@ -151,24 +131,39 @@
       "id": "smichovska-formanka",
       "name": "Smíchovská Formanka",
       "url": "http://smichovskaformanka.cz/",
+      "source": "live",
       "status": "ok",
-      "source": "fallback",
-      "message": "Zobrazeno ukázkové menu (Menu pro dnešní den není na stránce dostupné.).",
+      "message": "Načteno.",
       "items": [
         {
-          "type": "soup",
-          "name": "Bramboračka",
-          "price": 42
+          "type": "main",
+          "name": "Česnečka s krutony",
+          "price": 49
         },
         {
           "type": "main",
-          "name": "Segedínský guláš, houskový knedlík",
-          "price": 175
+          "name": "Kuřecí Kiev s bramborovou kaší a rajčatovým salátem",
+          "price": 189
         },
         {
           "type": "main",
-          "name": "Kuřecí nudličky na kari, rýže",
-          "price": 172
+          "name": "Kuřecí stroganoff s jasmínovou rýží",
+          "price": 185
+        },
+        {
+          "type": "main",
+          "name": "Štěpánská hovězí roštěná s houskovým knedlíkem",
+          "price": 189
+        },
+        {
+          "type": "main",
+          "name": "Špagety puttanesca s parmazánem",
+          "price": 179
+        },
+        {
+          "type": "main",
+          "name": "Gril. vepřová panenka s pepřovou omáčkou a hranolkami",
+          "price": 195
         }
       ]
     },
