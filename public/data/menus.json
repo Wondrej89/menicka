@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T17:58:08.337Z",
-  "weekday": 1,
+  "generatedAt": "2026-12-08T17:28:48.527Z",
+  "weekday": 2,
   "menus": [
     {
       "id": "andel-restaurant",
@@ -37,28 +37,33 @@
       "items": [
         {
           "type": "main",
-          "name": "z pečené zeleniny, tarhoňa",
+          "name": "Hrachová s uzeninou",
           "price": 38
         },
         {
           "type": "main",
-          "name": "Segedínský guláš, houskové knedlíky (1a,3,7)",
-          "price": 175
-        },
-        {
-          "type": "main",
-          "name": "Smažený sýr, vařené brambory, tatarka (1a,3,7)",
+          "name": "Zapečené francouzské brambory, okurka",
           "price": 169
         },
         {
           "type": "main",
-          "name": "Pečené krůtí prso, grilovaná zelenina, bulgur (1a)",
+          "name": "Hovězí nudličky „Stroganoff“, dušená rýže (1a,7)",
+          "price": 175
+        },
+        {
+          "type": "main",
+          "name": "Špikované králičí stehno v hořčičné omáčce, špecle (1a,3,7,10)",
           "price": 179
         },
         {
           "type": "main",
-          "name": "Tortigllioni s tyrolským špekem, omáčkou z pečených paprik, rukolou a parmazánem",
-          "price": 175
+          "name": "Steak z vepřové pečeně Duroc, pepřová omáčka, grenaile s rozmarýnem (1a,7)",
+          "price": 195
+        },
+        {
+          "type": "main",
+          "name": "-kuřecí řízek v parmazánové strouhance, zapečená mozzarella s tomaty, pasta, rukola",
+          "price": 189
         }
       ]
     },
@@ -97,27 +102,27 @@
       "items": [
         {
           "type": "soup",
-          "name": "Rajčatový krém zjemněný smetanou, fritátové nudle",
+          "name": "Frankfurtská polévka s uzeninou",
           "price": 49
         },
         {
           "type": "main",
-          "name": "Kuřecí medailonky na grilu s omáčkou z brusinek, červeného vína a demi glace, bramborové krokety",
+          "name": "Naše linguine ala carbonara s anglickou slaninou, česnekem, vaječným žloutkem, smetanou a sýrem Gran Moravia",
           "price": 189
         },
         {
           "type": "main",
-          "name": "Salát s vepřovou panenkou, mixem listových salátů, avokádem, rajčetem, paprikou, balkánským sýrem, ořechy a francouzským dresinkem, opečená tortilla",
+          "name": "Kuřecí stripsy ala kfc s česnekovým dipem, bramborovými hranolky a salátkem Coleslaw",
+          "price": 189
+        },
+        {
+          "type": "main",
+          "name": "Americký salát COOB s vepřovou panenkou, římským salátem, anglickou slaninou, vařeným vejcem, avokádem, rajčetem, salátovou okurkou, sýrem Niva a hořčičným dresinkem, opečený toast",
           "price": 199
         },
         {
           "type": "main",
-          "name": "Rajská omáčka s hovězí pečení a houskovým knedlíkem",
-          "price": 209
-        },
-        {
-          "type": "main",
-          "name": "Hovězí Blue cheese burger – listový salát, rajče, modrý sýr a česneková majonéza, hranolky",
+          "name": "Hovězí burger Smíchovna – listový salát, rajče, slanina, čedar, karamelizovaná cibulka, kyselá okurka a česneková majonéza, hranolky",
           "price": 259
         },
         {
@@ -136,33 +141,33 @@
       "message": "Načteno.",
       "items": [
         {
-          "type": "main",
-          "name": "Česnečka s krutony",
+          "type": "soup",
+          "name": "Gulášová polévka",
           "price": 49
         },
         {
           "type": "main",
-          "name": "Kuřecí Kiev s bramborovou kaší a rajčatovým salátem",
+          "name": "Hovězí roštěná s koprovou omáčkou a houskovým knedlíkem",
           "price": 189
         },
         {
           "type": "main",
-          "name": "Kuřecí stroganoff s jasmínovou rýží",
-          "price": 185
-        },
-        {
-          "type": "main",
-          "name": "Štěpánská hovězí roštěná s houskovým knedlíkem",
+          "name": "Kuřecí steak s čedarovou omáčkou, americké brambory",
           "price": 189
         },
         {
           "type": "main",
-          "name": "Špagety puttanesca s parmazánem",
+          "name": "Pečené kuřecí stehno na slanině s jasmínovou rýží",
           "price": 179
         },
         {
           "type": "main",
-          "name": "Gril. vepřová panenka s pepřovou omáčkou a hranolkami",
+          "name": "Směs tří barev s bramboráčky",
+          "price": 189
+        },
+        {
+          "type": "main",
+          "name": "Fritované kalamáry s hranolkami, zeleninovým salátem a citrónovou majonézou",
           "price": 195
         }
       ]
