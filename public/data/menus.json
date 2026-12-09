@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-08T17:28:48.527Z",
-  "weekday": 2,
+  "generatedAt": "2026-12-09T19:44:55.091Z",
+  "weekday": 3,
   "menus": [
     {
       "id": "andel-restaurant",
@@ -37,33 +37,28 @@
       "items": [
         {
           "type": "main",
-          "name": "Hrachová s uzeninou",
+          "name": "Mexická fazolová",
           "price": 38
         },
         {
           "type": "main",
-          "name": "Zapečené francouzské brambory, okurka",
-          "price": 169
-        },
-        {
-          "type": "main",
-          "name": "Hovězí nudličky „Stroganoff“, dušená rýže (1a,7)",
+          "name": "Moravský vrabec, bílé zelí, bramborové knedlíky (1a,3)",
           "price": 175
         },
         {
           "type": "main",
-          "name": "Špikované králičí stehno v hořčičné omáčce, špecle (1a,3,7,10)",
+          "name": "Kuřecí nudličky Kung Pao, jasmínová rýže (1a,6,8)",
+          "price": 175
+        },
+        {
+          "type": "main",
+          "name": "Špíz z vepřové panenky, slaniny a papriky, americké brambory, BBQ majonéza",
           "price": 179
         },
         {
           "type": "main",
-          "name": "Steak z vepřové pečeně Duroc, pepřová omáčka, grenaile s rozmarýnem (1a,7)",
-          "price": 195
-        },
-        {
-          "type": "main",
-          "name": "-kuřecí řízek v parmazánové strouhance, zapečená mozzarella s tomaty, pasta, rukola",
-          "price": 189
+          "name": "Grilovaný losos, batátové pyré, pečená zelenina",
+          "price": 209
         }
       ]
     },
@@ -101,28 +96,28 @@
       "message": "Načteno.",
       "items": [
         {
-          "type": "soup",
-          "name": "Frankfurtská polévka s uzeninou",
+          "type": "main",
+          "name": "Staročeská kulajda s vejci a bramborem",
           "price": 49
         },
         {
           "type": "main",
-          "name": "Naše linguine ala carbonara s anglickou slaninou, česnekem, vaječným žloutkem, smetanou a sýrem Gran Moravia",
+          "name": "Kuřecí prsíčko na grilu se salátem Waldorf (celer, jablko, ořechy, majonéza, citronová šťáva, římský salát), rozpečená bagetka",
           "price": 189
         },
         {
           "type": "main",
-          "name": "Kuřecí stripsy ala kfc s česnekovým dipem, bramborovými hranolky a salátkem Coleslaw",
+          "name": "Vepřový guláš na smíchovském pivu se smetanovým křenem a bramborovými haluškami",
           "price": 189
         },
         {
           "type": "main",
-          "name": "Americký salát COOB s vepřovou panenkou, římským salátem, anglickou slaninou, vařeným vejcem, avokádem, rajčetem, salátovou okurkou, sýrem Niva a hořčičným dresinkem, opečený toast",
+          "name": "Krůtí medailonky na grilu s houbovým ragú a šťouchaným bramborem",
           "price": 199
         },
         {
           "type": "main",
-          "name": "Hovězí burger Smíchovna – listový salát, rajče, slanina, čedar, karamelizovaná cibulka, kyselá okurka a česneková majonéza, hranolky",
+          "name": "Hovězí Texas burger – listový salát, rajče, cibulové kroužky, tekutý čedar a dijonská majonéza, hranolky",
           "price": 259
         },
         {
@@ -142,33 +137,33 @@
       "items": [
         {
           "type": "soup",
-          "name": "Gulášová polévka",
+          "name": "Hovězí vývar s játr. knedlíčky, zeleninou a nudlemi",
           "price": 49
         },
         {
           "type": "main",
-          "name": "Hovězí roštěná s koprovou omáčkou a houskovým knedlíkem",
+          "name": "Hovězí guláš s houskovým knedlíkem",
           "price": 189
         },
         {
           "type": "main",
-          "name": "Kuřecí steak s čedarovou omáčkou, americké brambory",
-          "price": 189
+          "name": "Smaž. uzený oštiepok s vařeným bramborem a tatarskou om.",
+          "price": 185
         },
         {
           "type": "main",
-          "name": "Pečené kuřecí stehno na slanině s jasmínovou rýží",
-          "price": 179
-        },
-        {
-          "type": "main",
-          "name": "Směs tří barev s bramboráčky",
-          "price": 189
-        },
-        {
-          "type": "main",
-          "name": "Fritované kalamáry s hranolkami, zeleninovým salátem a citrónovou majonézou",
+          "name": "Vepřový steak zapečený slaninou a hermelínem s hranolkami a česnekovou majonézou",
           "price": 195
+        },
+        {
+          "type": "main",
+          "name": "Kuřecí stir-fry s jasmínovou rýží",
+          "price": 185
+        },
+        {
+          "type": "main",
+          "name": "Platýs s citr. omáčkou, čočkou beluga, zeleninou a rukolou",
+          "price": 199
         }
       ]
     },
