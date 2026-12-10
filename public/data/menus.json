@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-09T19:44:55.091Z",
-  "weekday": 3,
+  "generatedAt": "2026-12-10T21:40:43.719Z",
+  "weekday": 4,
   "menus": [
     {
       "id": "andel-restaurant",
@@ -37,28 +37,28 @@
       "items": [
         {
           "type": "main",
-          "name": "Mexická fazolová",
+          "name": "Zelná s bramborem",
           "price": 38
         },
         {
           "type": "main",
-          "name": "Moravský vrabec, bílé zelí, bramborové knedlíky (1a,3)",
+          "name": "Brynzové halušky s pečenou slaninou a smaženou cibulkou (1a,3,7)",
           "price": 175
         },
         {
           "type": "main",
-          "name": "Kuřecí nudličky Kung Pao, jasmínová rýže (1a,6,8)",
-          "price": 175
-        },
-        {
-          "type": "main",
-          "name": "Špíz z vepřové panenky, slaniny a papriky, americké brambory, BBQ majonéza",
+          "name": "Jelení ragú v kořenové zelenině a červeném víně, karlovarské knedlíky",
           "price": 179
         },
         {
           "type": "main",
-          "name": "Grilovaný losos, batátové pyré, pečená zelenina",
-          "price": 209
+          "name": "Smažený krůtí řízek, bramborová kaše, šopský salát",
+          "price": 175
+        },
+        {
+          "type": "main",
+          "name": "Dukátové buchtičky s vanilkovým šodó",
+          "price": 169
         }
       ]
     },
@@ -66,24 +66,39 @@
       "id": "corleone-andel",
       "name": "Corleone Anděl",
       "url": "https://www.corleone.cz/poledni-menu-andel",
+      "source": "live",
       "status": "ok",
-      "source": "fallback",
-      "message": "Zobrazeno ukázkové menu (Menu pro dnešní den není na stránce dostupné.).",
+      "message": "Načteno.",
       "items": [
         {
           "type": "soup",
-          "name": "Rajčatová polévka s bazalkou",
-          "price": 45
+          "name": "KRÉMOVÁ ČESNEČKA S KRUTONY, PARMAZÁNEM A SLANINOU",
+          "price": 69
+        },
+        {
+          "type": "soup",
+          "name": "FUSILLI S KRÉMOVOU OMÁČKOU Z PEČENÝCH PAPRIK, GRILOVANOU PANCETTOU, BAZALKOU A PARMAZÁNEM",
+          "price": 189
         },
         {
           "type": "main",
-          "name": "Spaghetti Bolognese",
-          "price": 185
+          "name": "sliced beef rump steak with parmesan mashed potatoes, roasted pepper, red onion, pickled garlic and demi-glace sauce",
+          "price": 199
         },
         {
           "type": "main",
-          "name": "Pizza Prosciutto",
-          "price": 195
+          "name": "PETRŽELKOVÁ PALAČINKA PLNĚNÁ MLETÝM MASEM, KOZÍM SÝREM A BABY ŠPENÁTEM, OMÁČKA ZE SÝRA TALEGGIO",
+          "price": 199
+        },
+        {
+          "type": "main",
+          "name": "INSALATA CAESAR – ŘÍMSKÝ SALÁT S KREVETAMI, RESTOVANOU SLANINOU, MÁSLOVÝMI KRUTONY, HOBLINKAMI PARMAZÁNU A DRESINKEM CAESAR",
+          "price": 199
+        },
+        {
+          "type": "main",
+          "name": "PIZZA SE SMETANOU, PESTEM ZE SUŠENÝCH RAJČAT, MOZZARELLOU, SLANINOU A CAMEMBERTEM",
+          "price": 189
         }
       ]
     },
@@ -91,39 +106,24 @@
       "id": "smichovna",
       "name": "Smíchovna",
       "url": "https://www.smichovna.cz/tydenni-nabidka",
-      "source": "live",
       "status": "ok",
-      "message": "Načteno.",
+      "source": "fallback",
+      "message": "Zobrazeno ukázkové menu (online zdroj je dočasně nedostupný).",
       "items": [
         {
-          "type": "main",
-          "name": "Staročeská kulajda s vejci a bramborem",
-          "price": 49
+          "type": "soup",
+          "name": "Hovězí vývar s nudlemi",
+          "price": 45
         },
         {
           "type": "main",
-          "name": "Kuřecí prsíčko na grilu se salátem Waldorf (celer, jablko, ořechy, majonéza, citronová šťáva, římský salát), rozpečená bagetka",
-          "price": 189
-        },
-        {
-          "type": "main",
-          "name": "Vepřový guláš na smíchovském pivu se smetanovým křenem a bramborovými haluškami",
-          "price": 189
-        },
-        {
-          "type": "main",
-          "name": "Krůtí medailonky na grilu s houbovým ragú a šťouchaným bramborem",
+          "name": "Svíčková na smetaně, houskový knedlík",
           "price": 199
         },
         {
           "type": "main",
-          "name": "Hovězí Texas burger – listový salát, rajče, cibulové kroužky, tekutý čedar a dijonská majonéza, hranolky",
-          "price": 259
-        },
-        {
-          "type": "main",
-          "name": "Domácí lívance s omáčkou z lesních plodů a zakysanou smetanou",
-          "price": 149
+          "name": "Vepřový řízek, bramborový salát",
+          "price": 189
         }
       ]
     },
@@ -136,33 +136,33 @@
       "message": "Načteno.",
       "items": [
         {
-          "type": "soup",
-          "name": "Hovězí vývar s játr. knedlíčky, zeleninou a nudlemi",
+          "type": "main",
+          "name": "Dršťková z hlívy",
           "price": 49
         },
         {
           "type": "main",
-          "name": "Hovězí guláš s houskovým knedlíkem",
-          "price": 189
-        },
-        {
-          "type": "main",
-          "name": "Smaž. uzený oštiepok s vařeným bramborem a tatarskou om.",
-          "price": 185
-        },
-        {
-          "type": "main",
-          "name": "Vepřový steak zapečený slaninou a hermelínem s hranolkami a česnekovou majonézou",
+          "name": "Rozlítaný španělský ptáček s jasmínovou rýži",
           "price": 195
         },
         {
           "type": "main",
-          "name": "Kuřecí stir-fry s jasmínovou rýží",
-          "price": 185
+          "name": "Smažená gouda se šunkou s vař. bramborem a tatarskou om.",
+          "price": 179
         },
         {
           "type": "main",
-          "name": "Platýs s citr. omáčkou, čočkou beluga, zeleninou a rukolou",
+          "name": "Kuřecí steak zapečený cheddarem a jalapeňo papričkami s pečenými grenaillemi s červenou cibulí",
+          "price": 189
+        },
+        {
+          "type": "main",
+          "name": "Vepřové kostky s fazolemi, zeleninou a domácím chlebem",
+          "price": 179
+        },
+        {
+          "type": "main",
+          "name": "Hovězí burger s omáčkou salsa verde, ledovým salátem, rajčata, červená cibule s hranolkami a majonézou",
           "price": 199
         }
       ]
