@@ -1,39 +1,29 @@
 {
-  "generatedAt": "2026-12-16T01:45:49.265Z",
+  "generatedAt": "2026-12-16T16:30:20.575Z",
   "weekday": 3,
   "menus": [
     {
       "id": "andel-restaurant",
       "name": "Anděl Restaurant",
       "url": "https://www.restauraceandel.cz/denni-nabidka",
-      "source": "live",
       "status": "ok",
-      "message": "Načteno.",
+      "source": "fallback",
+      "message": "Zobrazeno ukázkové menu (Menu pro dnešní den není na stránce dostupné.).",
       "items": [
         {
           "type": "soup",
-          "name": "Italská čočková polévka, zelenina, pancetta",
-          "price": 55
+          "name": "Silný hovězí vývar s masem a nudlemi",
+          "price": 49
         },
         {
           "type": "main",
-          "name": "Asijský salát z rýžových nudlí, zelenina, tofu, koriandr, limetka",
-          "price": 184
+          "name": "Kuřecí steak s pepřovou omáčkou, hranolky",
+          "price": 189
         },
         {
           "type": "main",
-          "name": "Krůtí nudličky na hořčici, fazolky, smetana, rýže",
-          "price": 194
-        },
-        {
-          "type": "main",
-          "name": "Uzený vepřový bůček, špenát, pečené bramborové šišky na sádle",
-          "price": 194
-        },
-        {
-          "type": "main",
-          "name": "Hovězí smash burger, slanináda, zauzená majonéza, cheddar, zelenina, coleslaw",
-          "price": 224
+          "name": "Smažený eidam, vařené brambory, tatarská omáčka",
+          "price": 175
         }
       ]
     },
@@ -43,31 +33,36 @@
       "url": "https://biferestaurant.cz/pages/denni-menu",
       "source": "live",
       "status": "ok",
-      "message": "Načteno.",
+      "message": "Načteno (stránka neobsahuje označení dnešního dne, zobrazeny rozpoznané položky).",
       "items": [
         {
           "type": "main",
-          "name": "Kulajda",
+          "name": "Cizrnová s uzeninou",
           "price": 38
         },
         {
           "type": "main",
-          "name": "Pečená BBQ šunka od kosti, křenová kaše",
-          "price": 169
-        },
-        {
-          "type": "main",
-          "name": "Gratinovaný kuřecí steak rajčaty a mozzarellou, americké brambory, majonéza s kapary",
+          "name": "Kančí kostky na česneku a rozmarýnu, červené zelí, bramborové knedlíky (1a,3)",
           "price": 175
         },
         {
           "type": "main",
-          "name": "Chilli con Carné, divoká rýže, koriandr, zakysaná smetana",
+          "name": "Uzená vepřová plec, tymiánová čočka, sázené vejce, okurka (1a,3,10)",
+          "price": 175
+        },
+        {
+          "type": "main",
+          "name": "Pečené kuřecí stehno, zelený hrášek, batátové pyré (1a,7)",
           "price": 179
         },
         {
           "type": "main",
-          "name": "Rajčata, mozzarella, šunka od kosti, žampióny, bazalka",
+          "name": "Grilované filátko z candáta, pečené papriky s fenyklem, grenaile s rozmarýnem",
+          "price": 219
+        },
+        {
+          "type": "main",
+          "name": "Quattro Formaggi",
           "price": 179
         }
       ]
