@@ -1,39 +1,29 @@
 {
-  "generatedAt": "2026-12-17T12:07:45.577Z",
+  "generatedAt": "2026-12-17T17:58:47.598Z",
   "weekday": 4,
   "menus": [
     {
       "id": "andel-restaurant",
       "name": "Anděl Restaurant",
       "url": "https://www.restauraceandel.cz/denni-nabidka",
-      "source": "live",
       "status": "ok",
-      "message": "Načteno.",
+      "source": "fallback",
+      "message": "Zobrazeno ukázkové menu (Menu pro dnešní den není na stránce dostupné.).",
       "items": [
         {
-          "type": "main",
-          "name": "Vichyssoise s pečenou slaninou",
-          "price": 55
+          "type": "soup",
+          "name": "Silný hovězí vývar s masem a nudlemi",
+          "price": 49
         },
         {
           "type": "main",
-          "name": "Řecký salát",
-          "price": 184
+          "name": "Kuřecí steak s pepřovou omáčkou, hranolky",
+          "price": 189
         },
         {
           "type": "main",
-          "name": "Hamburská vepřová plec, karlovarské knedlíky",
-          "price": 194
-        },
-        {
-          "type": "main",
-          "name": "Pečená treska, cizrnová kaše, limetka, koriandr, pečený květák, lilek, bylinkové máslo",
-          "price": 194
-        },
-        {
-          "type": "main",
-          "name": "Italské houbové rizoto, lišky, filírovaná vepřová panenka, rukola, sýr",
-          "price": 224
+          "name": "Smažený eidam, vařené brambory, tatarská omáčka",
+          "price": 175
         }
       ]
     },
@@ -43,37 +33,32 @@
       "url": "https://biferestaurant.cz/pages/denni-menu",
       "source": "live",
       "status": "ok",
-      "message": "Načteno.",
+      "message": "Načteno (stránka neobsahuje označení dnešního dne, zobrazeny rozpoznané položky).",
       "items": [
         {
           "type": "main",
-          "name": "Cizrnová s uzeninou",
+          "name": "Frankfurtská",
           "price": 38
         },
         {
           "type": "main",
-          "name": "Kančí kostky na česneku a rozmarýnu, červené zelí, bramborové knedlíky (1a,3)",
+          "name": "Vepřové nudličky v karotce a kokosovém mléce, rýže basmati",
           "price": 175
         },
         {
           "type": "main",
-          "name": "Uzená vepřová plec, tymiánová čočka, sázené vejce, okurka (1a,3,10)",
+          "name": "Maďarský hovězí perkelt, halušky, zakysaná smetana",
           "price": 175
         },
         {
           "type": "main",
-          "name": "Pečené kuřecí stehno, zelený hrášek, batátové pyré (1a,7)",
-          "price": 179
+          "name": "Smažený kuřecí řízek, bramborový salát/ kaše",
+          "price": 175
         },
         {
-          "type": "main",
-          "name": "Grilované filátko z candáta, pečené papriky s fenyklem, grenaile s rozmarýnem",
-          "price": 219
-        },
-        {
-          "type": "main",
-          "name": "Quattro Formaggi",
-          "price": 179
+          "type": "soup",
+          "name": "3ks Kynuté jahodové knedlíky se strouhaným tvarohem, cukrem a máslem",
+          "price": 169
         }
       ]
     },
@@ -81,39 +66,24 @@
       "id": "corleone-andel",
       "name": "Corleone Anděl",
       "url": "https://www.corleone.cz/poledni-menu-andel",
-      "source": "live",
       "status": "ok",
-      "message": "Načteno.",
+      "source": "fallback",
+      "message": "Zobrazeno ukázkové menu (Menu pro dnešní den není na stránce dostupné.).",
       "items": [
         {
           "type": "soup",
-          "name": "POLÉVKA TOM YUM S KOUSKY RYB A MOŘSKÝCH PLODŮ, ZELENINOU A HOUBAMI SHIITAKE",
-          "price": 69
+          "name": "Rajčatová polévka s bazalkou",
+          "price": 45
         },
         {
           "type": "main",
-          "name": "FILÍROVANÝ HOVĚZÍ FLANK STEAK S PEČENÝMI BRAMBORAMI S PARMAZÁNEM A SLANINOU A OMÁČKOU Z PEČENÉHO ČESNEKU",
-          "price": 219
+          "name": "Spaghetti Bolognese",
+          "price": 185
         },
         {
           "type": "main",
-          "name": "RIGATONI SE SMETANOU, PISTÁCIOVÝM PESTEM, KUŘECÍM MASEM A BABY ŠPENÁTEM",
-          "price": 199
-        },
-        {
-          "type": "main",
-          "name": "MÍCHANÝ SALÁT S PIKANTNÍMI ANČOVIČKAMI, OKURKOU, PEČENOU PAPRIKOU, SUŠENÝMI RAJČATY, ITALSKÝM CHLEBEM, CHILLI DRESINKEM A SICILSKÝM CITRONEM",
-          "price": 199
-        },
-        {
-          "type": "main",
-          "name": "TAŠTIČKY PLNĚNÉ PEČENÝM LILKEM, GORGONZOLOU A RUKOLOU, S RAJČATOVOU OMÁČKOU A UZENÝMI SUŠENÝMI RAJČATY",
-          "price": 199
-        },
-        {
-          "type": "main",
-          "name": "PIZZA · RAJČATA, MOZZARELLA, OLIVY, CIBULE A TUŇÁK",
-          "price": 189
+          "name": "Pizza Prosciutto",
+          "price": 195
         }
       ]
     },
@@ -161,39 +131,24 @@
       "id": "smichovska-formanka",
       "name": "Smíchovská Formanka",
       "url": "http://smichovskaformanka.cz/",
-      "source": "live",
       "status": "ok",
-      "message": "Načteno.",
+      "source": "fallback",
+      "message": "Zobrazeno ukázkové menu (Menu pro dnešní den není na stránce dostupné.).",
       "items": [
         {
-          "type": "main",
-          "name": "Cizrnová se slaninou a krutony",
-          "price": 49
+          "type": "soup",
+          "name": "Bramboračka",
+          "price": 42
         },
         {
           "type": "main",
-          "name": "Kuřecí steak s hořčičnou omáčkou a šťouch. bramborem",
-          "price": 189
+          "name": "Segedínský guláš, houskový knedlík",
+          "price": 175
         },
         {
           "type": "main",
-          "name": "Smažené žampiony s vař. bramborem a tatarskou omáčkou",
-          "price": 179
-        },
-        {
-          "type": "main",
-          "name": "Kuřecí stehno na paprice s těstovinou",
-          "price": 185
-        },
-        {
-          "type": "main",
-          "name": "Gnocchi s vepřovým, smetanou, baby špenátem a parmez.",
-          "price": 185
-        },
-        {
-          "type": "main",
-          "name": "Hovězí cheeseburger, salát, rajče, okurka, červená cibule s hranolkami a koktejlovou majonézou",
-          "price": 199
+          "name": "Kuřecí nudličky na kari, rýže",
+          "price": 172
         }
       ]
     },
