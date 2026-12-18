@@ -1,39 +1,29 @@
 {
-  "generatedAt": "2026-12-18T11:48:29.909Z",
+  "generatedAt": "2026-12-18T17:09:48.952Z",
   "weekday": 5,
   "menus": [
     {
       "id": "andel-restaurant",
       "name": "Anděl Restaurant",
       "url": "https://www.restauraceandel.cz/denni-nabidka",
-      "source": "live",
       "status": "ok",
-      "message": "Načteno.",
+      "source": "fallback",
+      "message": "Zobrazeno ukázkové menu (Nepodařilo se rozpoznat položky menu.).",
       "items": [
         {
           "type": "soup",
-          "name": "Kukuřičný krém s popcornem a chilli",
-          "price": 55
+          "name": "Silný hovězí vývar s masem a nudlemi",
+          "price": 49
         },
         {
           "type": "main",
-          "name": "Chilli sin carne, rýže",
-          "price": 184
+          "name": "Kuřecí steak s pepřovou omáčkou, hranolky",
+          "price": 189
         },
         {
           "type": "main",
-          "name": "Kuřecí stehenní řízek, bramborový salát, citron",
-          "price": 194
-        },
-        {
-          "type": "main",
-          "name": "Vařené hovězí v koprové omáčka, houskové knedlíky",
-          "price": 194
-        },
-        {
-          "type": "main",
-          "name": "Vepřová kotleta na grilu, sázené vejce, kukuřice, vepřová šťáva, focaccia",
-          "price": 224
+          "name": "Smažený eidam, vařené brambory, tatarská omáčka",
+          "price": 175
         }
       ]
     },
@@ -43,31 +33,26 @@
       "url": "https://biferestaurant.cz/pages/denni-menu",
       "source": "live",
       "status": "ok",
-      "message": "Načteno.",
+      "message": "Načteno (stránka neobsahuje označení dnešního dne, zobrazeny rozpoznané položky).",
       "items": [
         {
-          "type": "main",
-          "name": "Frankfurtská",
+          "type": "soup",
+          "name": "Hovězí vývar s masem, zeleninou a nudlemi",
           "price": 38
         },
         {
           "type": "main",
-          "name": "Vepřové nudličky v karotce a kokosovém mléce, rýže basmati",
-          "price": 175
+          "name": "Špikovaná hovězí pečeně se svíčkovou omáčkou, houskové knedlíky, brusinky",
+          "price": 179
         },
         {
           "type": "main",
-          "name": "Maďarský hovězí perkelt, halušky, zakysaná smetana",
-          "price": 175
+          "name": "Pečený květák na kari a kokosovém mléce, koriandr, rýže basmati",
+          "price": 169
         },
         {
           "type": "main",
-          "name": "Smažený kuřecí řízek, bramborový salát/ kaše",
-          "price": 175
-        },
-        {
-          "type": "soup",
-          "name": "3ks Kynuté jahodové knedlíky se strouhaným tvarohem, cukrem a máslem",
+          "name": "Pikantní kuřecí nudličky se zeleninou, bramboráčky",
           "price": 169
         }
       ]
@@ -76,39 +61,24 @@
       "id": "corleone-andel",
       "name": "Corleone Anděl",
       "url": "https://www.corleone.cz/poledni-menu-andel",
-      "source": "live",
       "status": "ok",
-      "message": "Načteno.",
+      "source": "fallback",
+      "message": "Zobrazeno ukázkové menu (Menu pro dnešní den není na stránce dostupné.).",
       "items": [
         {
           "type": "soup",
-          "name": "ŠPENÁTOVÝ KRÉM S TARHOŇOU, PARMAZÁNEM A ČESNEKOVÝM AIOLI",
-          "price": 69
-        },
-        {
-          "type": "soup",
-          "name": "SÉPIOVÉ RIGATONI S KRÉMOVÝM RUKOLOVÝM PESTEM, RUKOLOU, HOVĚZÍM MASEM A PARMAZÁNEM",
-          "price": 199
-        },
-        {
-          "type": "soup",
-          "name": "TELECÍ MAMINHA S GRILOVANÝM LILKEM, RAJČATOVOU OMÁČKOU, SUŠENÝMI RAJČATY, PARMAZÁNEM A GORGONZOLOVÝM KRÉMEM",
-          "price": 219
+          "name": "Rajčatová polévka s bazalkou",
+          "price": 45
         },
         {
           "type": "main",
-          "name": "MÍCHANÝ SALÁT S PIKANTNÍMI ANČOVIČKAMI, OKURKOU, PEČENOU PAPRIKOU, SUŠENÝMI RAJČATY, ITALSKÝM CHLEBEM, CHILLI DRESINKEM A SICILSKÝM CITRONEM",
-          "price": 199
+          "name": "Spaghetti Bolognese",
+          "price": 185
         },
         {
           "type": "main",
-          "name": "TAŠTIČKY PLNĚNÉ PEČENÝM LILKEM, GORGONZOLOU A RUKOLOU, S RAJČATOVOU OMÁČKOU A UZENÝMI SUŠENÝMI RAJČATY",
-          "price": 199
-        },
-        {
-          "type": "main",
-          "name": "PIZZA · SMETANA, MOZZARELLA, ŠUNKA, SALÁM TOSCANO A PARMAZÁN",
-          "price": 189
+          "name": "Pizza Prosciutto",
+          "price": 195
         }
       ]
     },
