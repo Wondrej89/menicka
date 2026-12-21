@@ -1,29 +1,29 @@
 {
-  "generatedAt": "2026-12-21T13:53:03.095Z",
+  "generatedAt": "2026-12-21T21:54:12.417Z",
   "weekday": 1,
   "menus": [
     {
       "id": "andel-restaurant",
       "name": "Anděl Restaurant",
       "url": "https://www.restauraceandel.cz/denni-nabidka",
-      "source": "live",
       "status": "ok",
-      "message": "Načteno.",
+      "source": "fallback",
+      "message": "Zobrazeno ukázkové menu (Menu pro dnešní den není na stránce dostupné.).",
       "items": [
         {
           "type": "soup",
-          "name": "Zelná polévka s klobásou",
-          "price": 55
+          "name": "Silný hovězí vývar s masem a nudlemi",
+          "price": 49
         },
         {
           "type": "main",
-          "name": "Smažený sýr, hranolky, tatarka",
-          "price": 184
+          "name": "Kuřecí steak s pepřovou omáčkou, hranolky",
+          "price": 189
         },
         {
           "type": "main",
-          "name": "Hovězí svíčková na smetaně, karlovarské knedlíky, brusinky",
-          "price": 194
+          "name": "Smažený eidam, vařené brambory, tatarská omáčka",
+          "price": 175
         }
       ]
     },
@@ -33,27 +33,27 @@
       "url": "https://biferestaurant.cz/pages/denni-menu",
       "source": "live",
       "status": "ok",
-      "message": "Načteno.",
+      "message": "Načteno (stránka neobsahuje označení dnešního dne, zobrazeny rozpoznané položky).",
       "items": [
         {
-          "type": "soup",
-          "name": "Hovězí vývar s masem, zeleninou a nudlemi",
+          "type": "main",
+          "name": "Hrstková s uzeninou",
           "price": 38
         },
         {
           "type": "main",
-          "name": "Špikovaná hovězí pečeně se svíčkovou omáčkou, houskové knedlíky, brusinky",
-          "price": 179
+          "name": "Hovězí guláš, houskové knedlíky/ těstoviny",
+          "price": 175
         },
         {
           "type": "main",
-          "name": "Pečený květák na kari a kokosovém mléce, koriandr, rýže basmati",
+          "name": "Smažený hermelín, vařené brambory, tatarka",
           "price": 169
         },
         {
           "type": "main",
-          "name": "Pikantní kuřecí nudličky se zeleninou, bramboráčky",
-          "price": 169
+          "name": "Pečené krůtí prso, ratatouille zelenina, bulgur",
+          "price": 175
         }
       ]
     },
@@ -61,34 +61,24 @@
       "id": "corleone-andel",
       "name": "Corleone Anděl",
       "url": "https://www.corleone.cz/poledni-menu-andel",
-      "source": "live",
       "status": "ok",
-      "message": "Načteno.",
+      "source": "fallback",
+      "message": "Zobrazeno ukázkové menu (Menu pro dnešní den není na stránce dostupné.).",
       "items": [
         {
-          "type": "main",
-          "name": "FRANCOUZSKÁ CIBULAČKA S KRUTONY, SÝREM BRIE A PETRŽELKOU",
-          "price": 69
-        },
-        {
           "type": "soup",
-          "name": "KRÉMOVÉ ITALSKÉ RISOTTO S CHERRY RAJČATY, KREVETAMI, PRAŽENÝMI OŘECHY A BYLINKOVOU SALSOU",
-          "price": 199
+          "name": "Rajčatová polévka s bazalkou",
+          "price": 45
         },
         {
           "type": "main",
-          "name": "PEČENÉ MASOVÉ KULIČKY S BABY BRAMBORAMI NA SMETANĚ, DEMIGLACE A NAKLÁDANOU ZELENINOU",
-          "price": 199
+          "name": "Spaghetti Bolognese",
+          "price": 185
         },
         {
           "type": "main",
-          "name": "QUESADILLA PLNĚNÁ TRHANÝM KUŘECÍM MASEM, ZELENINOU, CHEDDAREM A FAZOLEMI, S RAJČATOVOU SALSOU, ZAKYSANOU SMETANOU A MÍCHANÝM SALÁTKEM",
-          "price": 199
-        },
-        {
-          "type": "main",
-          "name": "PIZZA · RAJČATOVÝ ZÁKLAD, MOZZARELLA, CHORIZO, BERANÍ ROHY, SEKANÉ FEFERONKY A CIBULE",
-          "price": 189
+          "name": "Pizza Prosciutto",
+          "price": 195
         }
       ]
     },
