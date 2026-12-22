@@ -1,29 +1,29 @@
 {
-  "generatedAt": "2026-12-21T21:54:12.417Z",
-  "weekday": 1,
+  "generatedAt": "2026-12-22T13:14:06.886Z",
+  "weekday": 2,
   "menus": [
     {
       "id": "andel-restaurant",
       "name": "Anděl Restaurant",
       "url": "https://www.restauraceandel.cz/denni-nabidka",
+      "source": "live",
       "status": "ok",
-      "source": "fallback",
-      "message": "Zobrazeno ukázkové menu (Menu pro dnešní den není na stránce dostupné.).",
+      "message": "Načteno.",
       "items": [
         {
           "type": "soup",
-          "name": "Silný hovězí vývar s masem a nudlemi",
-          "price": 49
+          "name": "Hovězí vývar se zeleninou, nudle, játrové knedlíčky",
+          "price": 55
         },
         {
           "type": "main",
-          "name": "Kuřecí steak s pepřovou omáčkou, hranolky",
-          "price": 189
+          "name": "Vepřové výpečky, zelí, bramborové knedlíky",
+          "price": 184
         },
         {
           "type": "main",
-          "name": "Smažený eidam, vařené brambory, tatarská omáčka",
-          "price": 175
+          "name": "Caesar salát s kuřecím masem, slanina, hobliny sýra",
+          "price": 194
         }
       ]
     },
@@ -33,7 +33,7 @@
       "url": "https://biferestaurant.cz/pages/denni-menu",
       "source": "live",
       "status": "ok",
-      "message": "Načteno (stránka neobsahuje označení dnešního dne, zobrazeny rozpoznané položky).",
+      "message": "Načteno.",
       "items": [
         {
           "type": "main",
@@ -61,24 +61,34 @@
       "id": "corleone-andel",
       "name": "Corleone Anděl",
       "url": "https://www.corleone.cz/poledni-menu-andel",
+      "source": "live",
       "status": "ok",
-      "source": "fallback",
-      "message": "Zobrazeno ukázkové menu (Menu pro dnešní den není na stránce dostupné.).",
+      "message": "Načteno.",
       "items": [
         {
-          "type": "soup",
-          "name": "Rajčatová polévka s bazalkou",
-          "price": 45
+          "type": "main",
+          "name": "FRANCOUZSKÁ CIBULAČKA S KRUTONY, SÝREM BRIE A PETRŽELKOU",
+          "price": 69
         },
         {
           "type": "main",
-          "name": "Spaghetti Bolognese",
-          "price": 185
+          "name": "ŠPAGETY QUATTRO FORMAGGI S RUKOLOVÝM PESTEM, PETRŽELKOU A SLANINOU",
+          "price": 189
         },
         {
           "type": "main",
-          "name": "Pizza Prosciutto",
-          "price": 195
+          "name": "GRILOVANÁ TILÁPIE S RATATOUILLE A BAZALKOVOU OMÁČKOU",
+          "price": 219
+        },
+        {
+          "type": "main",
+          "name": "dressing and sicilian lemon",
+          "price": 199
+        },
+        {
+          "type": "main",
+          "name": "PIZZA · SMETANA, MOZZARELLA, ŠUNKA, KUKUŘICE A PARMAZÁN",
+          "price": 189
         }
       ]
     },
@@ -92,28 +102,28 @@
       "items": [
         {
           "type": "soup",
-          "name": "Česnekový krém zjemněný smetanou, chlebové krutony",
+          "name": "Kapustová polévka s bramborem a klobásou",
           "price": 49
         },
         {
           "type": "main",
-          "name": "Smažený květák s vařeným bramborem a naší tatarskou omáčkou",
-          "price": 179
+          "name": "Vepřová roláda se šťouchaným bramborem, silnou šťávou a salátkem Coleslaw",
+          "price": 189
         },
         {
           "type": "main",
-          "name": "Salát s vepřovou panenkou, mixem listových salátů, žlutým melounem, rajčetem, salátovou okurkou, vařeným vejcem, sýrem Niva a limetkovou emulzí s medem, opečená tortilla",
-          "price": 199
+          "name": "Bramborové noky s kuřecím masem, smetanou, česnekem a baby špenátem",
+          "price": 189
         },
         {
           "type": "main",
-          "name": "Dančí guláš s variací knedlíků, čerstvá cibulka",
+          "name": "Caesar con Gamberi – grilované krevety na římském salátu s krutony, caesar dresinkem a sýrem Gran Moravia",
           "price": 209
         },
         {
           "type": "main",
-          "name": "Caesar burger – kuřecí prso, listový salát, rajče, čedar, slanina a caesar dresink, hranolky",
-          "price": 249
+          "name": "Hovězí burger Smíchovna – listový salát, rajče, slanina, čedar, karamelizovaná cibulka, kyselá okurka a česneková majonéza, hranolky",
+          "price": 259
         },
         {
           "type": "main",
@@ -126,24 +136,34 @@
       "id": "smichovska-formanka",
       "name": "Smíchovská Formanka",
       "url": "http://smichovskaformanka.cz/",
+      "source": "live",
       "status": "ok",
-      "source": "fallback",
-      "message": "Zobrazeno ukázkové menu (Nepodařilo se rozpoznat položky menu.).",
+      "message": "Načteno.",
       "items": [
         {
           "type": "soup",
-          "name": "Bramboračka",
-          "price": 42
+          "name": "Gulášová polévka",
+          "price": 49
         },
         {
           "type": "main",
-          "name": "Segedínský guláš, houskový knedlík",
-          "price": 175
+          "name": "Svíčková na smetaně s houskovým knedlíkem",
+          "price": 189
         },
         {
           "type": "main",
-          "name": "Kuřecí nudličky na kari, rýže",
-          "price": 172
+          "name": "Vykoštěné vepřové koleno na pive se šťouchaným bramborem, křenem s hořčicí",
+          "price": 189
+        },
+        {
+          "type": "main",
+          "name": "ečená kuřecí křídla s chilli majonézou, hranolkami a zeleninovým salátem",
+          "price": 189
+        },
+        {
+          "type": "main",
+          "name": "BBQ vepřová žebra s hořčicí, křenem, kyselá okurka, beraní rohy, feferonky, cibulky s chlebem",
+          "price": 189
         }
       ]
     },
