@@ -1,29 +1,29 @@
 {
-  "generatedAt": "2026-12-22T19:57:55.757Z",
-  "weekday": 2,
+  "generatedAt": "2026-12-23T12:54:59.729Z",
+  "weekday": 3,
   "menus": [
     {
       "id": "andel-restaurant",
       "name": "Anděl Restaurant",
       "url": "https://www.restauraceandel.cz/denni-nabidka",
+      "source": "live",
       "status": "ok",
-      "source": "fallback",
-      "message": "Zobrazeno ukázkové menu (Menu pro dnešní den není na stránce dostupné.).",
+      "message": "Načteno.",
       "items": [
         {
           "type": "soup",
-          "name": "Silný hovězí vývar s masem a nudlemi",
-          "price": 49
+          "name": "Zelná polévka s klobásou",
+          "price": 55
         },
         {
           "type": "main",
-          "name": "Kuřecí steak s pepřovou omáčkou, hranolky",
-          "price": 189
+          "name": "Smažená krkovička, bramborová kaše, kyselá okurka",
+          "price": 184
         },
         {
           "type": "main",
-          "name": "Smažený eidam, vařené brambory, tatarská omáčka",
-          "price": 175
+          "name": "Míchaný zeleninový salát s grilovaným sýrem Halloumi",
+          "price": 194
         }
       ]
     },
@@ -77,22 +77,22 @@
         },
         {
           "type": "main",
-          "name": "ŠPAGETY QUATTRO FORMAGGI S RUKOLOVÝM PESTEM, PETRŽELKOU A SLANINOU",
+          "name": "GRILOVANÝ VEPŘOVÝ BŮČEK S CHILLI, BYLINKOVÝMI BRAMBORAMI A PEPŘOVOU OMÁČKOU",
+          "price": 209
+        },
+        {
+          "type": "main",
+          "name": "RIGATONI S PESTEM ZE SUŠENÝCH RAJČAT, KUŘECÍM MASEM, CHERRY RAJČATY A PETRŽELKOU",
           "price": 189
         },
         {
           "type": "main",
-          "name": "GRILOVANÁ TILÁPIE S RATATOUILLE A BAZALKOVOU OMÁČKOU",
-          "price": 219
-        },
-        {
-          "type": "main",
-          "name": "dressing and sicilian lemon",
+          "name": "QUESADILLA PLNĚNÁ TRHANÝM KUŘECÍM MASEM, ZELENINOU, CHEDDAREM A FAZOLEMI, S RAJČATOVOU SALSOU, ZAKYSANOU SMETANOU A MÍCHANÝM SALÁTKEM",
           "price": 199
         },
         {
           "type": "main",
-          "name": "PIZZA · SMETANA, MOZZARELLA, ŠUNKA, KUKUŘICE A PARMAZÁN",
+          "name": "PIZZA · RAJČATOVÝ ZÁKLAD, MOZZARELLA, CUKETA, KUŘECÍ MASO A SUŠENÁ RAJČATA",
           "price": 189
         }
       ]
@@ -107,27 +107,27 @@
       "items": [
         {
           "type": "soup",
-          "name": "Kapustová polévka s bramborem a klobásou",
+          "name": "Petrželovo celerový krém s ořechy",
           "price": 49
         },
         {
           "type": "main",
-          "name": "Vepřová roláda se šťouchaným bramborem, silnou šťávou a salátkem Coleslaw",
+          "name": "Naše linguine po toskánsku s česnekem, anglickou slaninou, olivovým olejem, rukolou, kapary, limetkou a sýrem Gran Moravia",
+          "price": 179
+        },
+        {
+          "type": "main",
+          "name": "Půlka baby kuřátka pečeného na másle s bramborovou kaší a kyselou okurkou",
           "price": 189
         },
         {
           "type": "main",
-          "name": "Bramborové noky s kuřecím masem, smetanou, česnekem a baby špenátem",
-          "price": 189
+          "name": "Salát s vepřovou panenkou, listovým salátem, avokádem, čočkou Beluga, rajčetem, salátovou okurkou a dresinkem ze zakysané smetany, medu a citronové šťávy, rozpečená bagetka",
+          "price": 199
         },
         {
           "type": "main",
-          "name": "Caesar con Gamberi – grilované krevety na římském salátu s krutony, caesar dresinkem a sýrem Gran Moravia",
-          "price": 209
-        },
-        {
-          "type": "main",
-          "name": "Hovězí burger Smíchovna – listový salát, rajče, slanina, čedar, karamelizovaná cibulka, kyselá okurka a česneková majonéza, hranolky",
+          "name": "Hovězí Gangster burger – listový salát, rajče, čedar, slanina, jalapeňos a chipotle majonéza, hranolky",
           "price": 259
         },
         {
@@ -141,24 +141,34 @@
       "id": "smichovska-formanka",
       "name": "Smíchovská Formanka",
       "url": "http://smichovskaformanka.cz/",
+      "source": "live",
       "status": "ok",
-      "source": "fallback",
-      "message": "Zobrazeno ukázkové menu (Menu pro dnešní den není na stránce dostupné.).",
+      "message": "Načteno.",
       "items": [
         {
-          "type": "soup",
-          "name": "Bramboračka",
-          "price": 42
+          "type": "main",
+          "name": "Česnečka s krutony",
+          "price": 49
         },
         {
           "type": "main",
-          "name": "Segedínský guláš, houskový knedlík",
-          "price": 175
+          "name": "Hovězí guláš s houskovým knedlíkem",
+          "price": 189
         },
         {
           "type": "main",
-          "name": "Kuřecí nudličky na kari, rýže",
-          "price": 172
+          "name": "Roastbeef s hranolkami a tatarskou omáčkou",
+          "price": 229
+        },
+        {
+          "type": "main",
+          "name": "Buřty na černém pivu s chlebem",
+          "price": 179
+        },
+        {
+          "type": "main",
+          "name": "Kachní roláda s houskovým knedlíkem a červeným zelím",
+          "price": 189
         }
       ]
     },
