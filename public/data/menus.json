@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T19:24:12.223Z",
-  "weekday": 3,
+  "generatedAt": "2026-12-24T12:59:10.249Z",
+  "weekday": 4,
   "menus": [
     {
       "id": "andel-restaurant",
@@ -66,34 +66,24 @@
       "id": "corleone-andel",
       "name": "Corleone Anděl",
       "url": "https://www.corleone.cz/poledni-menu-andel",
-      "source": "live",
       "status": "ok",
-      "message": "Načteno.",
+      "source": "fallback",
+      "message": "Zobrazeno ukázkové menu (Menu pro dnešní den není na stránce dostupné.).",
       "items": [
         {
           "type": "soup",
-          "name": "HOVĚZÍ VÝVAR S JÁTROVÝMI KNEDLÍČKY, DOMÁCÍMI NUDLEMI A ZELENINOU",
-          "price": 69
+          "name": "Rajčatová polévka s bazalkou",
+          "price": 45
         },
         {
           "type": "main",
-          "name": "ŘÍZEČKY Z VEPŘOVÉ KOTLETY SE SMETANOVÝMI BRAMBORAMI S JARNÍ CIBULKOU A DEMI-GLACE OMÁČKOU",
-          "price": 199
+          "name": "Spaghetti Bolognese",
+          "price": 185
         },
         {
           "type": "main",
-          "name": "TAGLIATELLE S HOUBOVÝM RAGÚ, PARMAZÁNEM, TYMIÁNEM A MOZZARELLOU",
-          "price": 189
-        },
-        {
-          "type": "main",
-          "name": "and a mixed saladdressing and sicilian lemon",
-          "price": 199
-        },
-        {
-          "type": "main",
-          "name": "PIZZA · RAJČATOVÝ ZÁKLAD, MOZZARELLA, CUKETA, KUŘECÍ MASO A SUŠENÁ RAJČATA",
-          "price": 189
+          "name": "Pizza Prosciutto",
+          "price": 195
         }
       ]
     },
@@ -107,22 +97,22 @@
       "items": [
         {
           "type": "soup",
-          "name": "Petrželovo celerový krém s ořechy",
+          "name": "Brokolicový krém s krutony",
           "price": 49
         },
         {
           "type": "main",
-          "name": "Naše linguine po toskánsku s česnekem, anglickou slaninou, olivovým olejem, rukolou, kapary, limetkou a sýrem Gran Moravia",
-          "price": 179
-        },
-        {
-          "type": "main",
-          "name": "Půlka baby kuřátka pečeného na másle s bramborovou kaší a kyselou okurkou",
+          "name": "Strapačky s uzeným masem, bílým zelím a smaženou cibulkou",
           "price": 189
         },
         {
           "type": "main",
-          "name": "Salát s vepřovou panenkou, listovým salátem, avokádem, čočkou Beluga, rajčetem, salátovou okurkou a dresinkem ze zakysané smetany, medu a citronové šťávy, rozpečená bagetka",
+          "name": "Kuřecí medailonky na grilu s omáčkou z dijonské hořčice, demi glace a smetany, šťouchaný brambor",
+          "price": 199
+        },
+        {
+          "type": "main",
+          "name": "Salát s vepřovou panenkou, mixem listových salátů, pečenou řepou, avokádem, ořechy, rukolou a malinovým dresinkem s olivovým olejem a limetkovou šťávou, rozpečená bagetka",
           "price": 199
         },
         {
@@ -134,31 +124,6 @@
           "type": "main",
           "name": "Domácí lívance s omáčkou z lesních plodů a zakysanou smetanou",
           "price": 149
-        },
-        {
-          "type": "soup",
-          "name": "Gulášová polévka s bramborem",
-          "price": 49
-        },
-        {
-          "type": "main",
-          "name": "Bramborové noky s bryndzou, vyškvařenou slaninou a vídeňskou cibulkou",
-          "price": 189
-        },
-        {
-          "type": "main",
-          "name": "Salát s kuřecím prsíčkem, listovým salátem, avokádem, rajčetem, salátovou okurkou, ananasem, jablky a ořechovou majonézou s kapkou brandy, opečený toast",
-          "price": 199
-        },
-        {
-          "type": "main",
-          "name": "Štěpánská hovězí pečeně s jasmínovou rýží",
-          "price": 209
-        },
-        {
-          "type": "main",
-          "name": "Hovězí Blue cheese burger – listový salát, rajče, modrý sýr a česneková majonéza, hranolky",
-          "price": 259
         }
       ]
     },
