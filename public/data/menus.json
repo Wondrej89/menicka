@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T19:25:50.948Z",
-  "weekday": 4,
+  "generatedAt": "2026-12-25T12:52:17.061Z",
+  "weekday": 5,
   "menus": [
     {
       "id": "andel-restaurant",
@@ -96,34 +96,14 @@
       "message": "Načteno.",
       "items": [
         {
-          "type": "soup",
-          "name": "Brokolicový krém s krutony",
-          "price": 49
+          "type": "main",
+          "name": "Silná novoroční česnečka s bramborem, kroupami a krutony z opečeného chleba",
+          "price": 55
         },
         {
           "type": "main",
-          "name": "Strapačky s uzeným masem, bílým zelím a smaženou cibulkou",
-          "price": 189
-        },
-        {
-          "type": "main",
-          "name": "Kuřecí medailonky na grilu s omáčkou z dijonské hořčice, demi glace a smetany, šťouchaný brambor",
+          "name": "Uzená krkovička s vařenou čočkou na kyselo, vídeňskou cibulkou a kyselou okurkou",
           "price": 199
-        },
-        {
-          "type": "main",
-          "name": "Salát s vepřovou panenkou, mixem listových salátů, pečenou řepou, avokádem, ořechy, rukolou a malinovým dresinkem s olivovým olejem a limetkovou šťávou, rozpečená bagetka",
-          "price": 199
-        },
-        {
-          "type": "main",
-          "name": "Hovězí Gangster burger – listový salát, rajče, čedar, slanina, jalapeňos a chipotle majonéza, hranolky",
-          "price": 259
-        },
-        {
-          "type": "main",
-          "name": "Domácí lívance s omáčkou z lesních plodů a zakysanou smetanou",
-          "price": 149
         }
       ]
     },
