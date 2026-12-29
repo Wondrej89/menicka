@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T14:17:32.924Z",
+  "generatedAt": "2026-12-29T21:25:00.583Z",
   "weekday": 2,
   "menus": [
     {
@@ -141,34 +141,24 @@
       "id": "smichovska-formanka",
       "name": "Smíchovská Formanka",
       "url": "http://smichovskaformanka.cz/",
-      "source": "live",
       "status": "ok",
-      "message": "Načteno.",
+      "source": "fallback",
+      "message": "Zobrazeno ukázkové menu (Menu pro dnešní den není na stránce dostupné.).",
       "items": [
         {
           "type": "soup",
-          "name": "Hovězí vývar s masem, zeleninou a nudlemi",
-          "price": 49
+          "name": "Bramboračka",
+          "price": 42
         },
         {
           "type": "main",
-          "name": "Vepřový steak zapečený modrým sýrem se šťouchaným bramborem",
-          "price": 189
+          "name": "Segedínský guláš, houskový knedlík",
+          "price": 175
         },
         {
           "type": "main",
-          "name": "Smažený květák s vařeným bramborem a tatarskou omáčkou",
-          "price": 179
-        },
-        {
-          "type": "main",
-          "name": "Hovězí na houbách s jasmínovou rýží",
-          "price": 189
-        },
-        {
-          "type": "main",
-          "name": "Kuřecí Quesadilla s jalapeňo papričkami, coriandrem, hranolkami, listovým salátem a zakysanou smetanou",
-          "price": 189
+          "name": "Kuřecí nudličky na kari, rýže",
+          "price": 172
         }
       ]
     },
