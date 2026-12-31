@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T13:42:15.502Z",
+  "generatedAt": "2026-12-31T20:44:54.031Z",
   "weekday": 4,
   "menus": [
     {
@@ -11,19 +11,29 @@
       "message": "Načteno.",
       "items": [
         {
-          "type": "soup",
-          "name": "Špenátová polévka s vejcem",
+          "type": "main",
+          "name": "Valašské kyselo",
           "price": 55
         },
         {
           "type": "main",
-          "name": "Vepřové kostky, bramborová kaše, vepřová šťáva",
+          "name": "Penne ve smetanové máčce, brokolice, niva, hobliny sýru",
           "price": 184
         },
         {
           "type": "main",
-          "name": "Míchaný zeleninový salát, smažené kuřecí stripsy, chipotle dresink",
+          "name": "Poké bowl s kousky tuňáka marinovaném v teriyaki",
           "price": 194
+        },
+        {
+          "type": "main",
+          "name": "Stroganoff z vepřové panenky, hranolky",
+          "price": 194
+        },
+        {
+          "type": "main",
+          "name": "Tortilla s kuřecím masem, zelný salát, česnekový dresink, zelenina, salátek",
+          "price": 224
         }
       ]
     },
